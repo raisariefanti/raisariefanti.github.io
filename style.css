@@ -1,8 +1,0 @@
-/* Starter kit: agent akan menulis ulang file ini sesuai AGENTS.md. */
-*, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, sans-serif; color: #111; background: #fff; }
-img { max-width: 100%; display: block; }
-
-.starter { min-height: 100vh; display: grid; place-content: center; gap: 12px; padding: 24px; text-align: center; }
-.starter__tag { margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #ff1c6a; }
-.starter h1 { margin: 0; font-size: clamp(28px, 5vw, 48px); }
